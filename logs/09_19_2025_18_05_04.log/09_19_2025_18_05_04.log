@@ -1,0 +1,29 @@
+[ 2025-09-19 18:05:15,943 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-09-19 18:05:15,960 ] 107 dagshub - INFO - Accessing as prathmkapde17
+[ 2025-09-19 18:05:16,636 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/repos/prathmkapde17/MLOps-Pipeline-for-Phishing-URL-Detection "HTTP/1.1 200 OK"
+[ 2025-09-19 18:05:17,019 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-09-19 18:05:17,019 ] 107 dagshub - INFO - Initialized MLflow to track repo "prathmkapde17/MLOps-Pipeline-for-Phishing-URL-Detection"
+[ 2025-09-19 18:05:17,019 ] 107 dagshub - INFO - Repository prathmkapde17/MLOps-Pipeline-for-Phishing-URL-Detection initialized!
+[ 2025-09-19 18:05:17,019 ] 20 root - INFO - Initiate the data ingestion
+[ 2025-09-19 18:05:18,856 ] 65 root - INFO - Performed train test split on the dataframe
+[ 2025-09-19 18:05:18,856 ] 67 root - INFO - Exited split_data_as_train_test method of Data_Ingestion class
+[ 2025-09-19 18:05:18,856 ] 75 root - INFO - Exporting train and test file path.
+[ 2025-09-19 18:05:18,892 ] 84 root - INFO - Exported train and test file path.
+[ 2025-09-19 18:05:18,901 ] 22 root - INFO - Data Initiation Completed
+[ 2025-09-19 18:05:18,902 ] 26 root - INFO - Initiate the data Validation
+[ 2025-09-19 18:05:19,003 ] 32 root - INFO - Required number of columns:2
+[ 2025-09-19 18:05:19,003 ] 33 root - INFO - Data frame has columns:31
+[ 2025-09-19 18:05:19,003 ] 32 root - INFO - Required number of columns:2
+[ 2025-09-19 18:05:19,003 ] 33 root - INFO - Data frame has columns:31
+[ 2025-09-19 18:05:19,166 ] 28 root - INFO - data Validation Completed
+[ 2025-09-19 18:05:19,166 ] 31 root - INFO - data Transformation started
+[ 2025-09-19 18:05:19,166 ] 63 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[ 2025-09-19 18:05:19,166 ] 65 root - INFO - Starting data transformation
+[ 2025-09-19 18:05:19,224 ] 48 root - INFO - Entered get_data_trnasformer_object method of Trnasformation class
+[ 2025-09-19 18:05:19,224 ] 53 root - INFO - Initialise KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[ 2025-09-19 18:05:19,272 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2025-09-19 18:05:19,278 ] 50 root - INFO - Exited the save_object method of MainUtils class
+[ 2025-09-19 18:05:19,278 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2025-09-19 18:05:19,282 ] 50 root - INFO - Exited the save_object method of MainUtils class
+[ 2025-09-19 18:05:19,283 ] 35 root - INFO - data Transformation completed
+[ 2025-09-19 18:05:19,283 ] 37 root - INFO - Model Training sstared

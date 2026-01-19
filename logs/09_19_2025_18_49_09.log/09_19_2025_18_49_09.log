@@ -1,0 +1,25 @@
+[ 2025-09-19 18:49:13,093 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-09-19 18:49:13,108 ] 107 dagshub - INFO - Accessing as prathmkapde17
+[ 2025-09-19 18:49:18,650 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/repos/prathmkapde17/MLOps-Pipeline-for-Phishing-URL-Detection "HTTP/1.1 200 OK"
+[ 2025-09-19 18:49:19,033 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-09-19 18:49:19,037 ] 107 dagshub - INFO - Initialized MLflow to track repo "prathmkapde17/MLOps-Pipeline-for-Phishing-URL-Detection"
+[ 2025-09-19 18:49:19,041 ] 107 dagshub - INFO - Repository prathmkapde17/MLOps-Pipeline-for-Phishing-URL-Detection initialized!
+[ 2025-09-19 18:50:25,290 ] 42 root - INFO - Start data Ingestion
+[ 2025-09-19 18:50:28,416 ] 65 root - INFO - Performed train test split on the dataframe
+[ 2025-09-19 18:50:28,416 ] 67 root - INFO - Exited split_data_as_train_test method of Data_Ingestion class
+[ 2025-09-19 18:50:28,418 ] 75 root - INFO - Exporting train and test file path.
+[ 2025-09-19 18:50:28,552 ] 84 root - INFO - Exported train and test file path.
+[ 2025-09-19 18:50:28,553 ] 45 root - INFO - Data Ingestion completed and artifact: DataIngestionArtifact(trained_file_path='Artifacts\\09_19_2025_18_49_09\\data_ingestion\\ingested\\train.csv', test_file_path='Artifacts\\09_19_2025_18_49_09\\data_ingestion\\ingested\\test.csv')
+[ 2025-09-19 18:50:28,562 ] 55 root - INFO - Initiate the data Validation
+[ 2025-09-19 18:50:28,696 ] 32 root - INFO - Required number of columns:2
+[ 2025-09-19 18:50:28,696 ] 33 root - INFO - Data frame has columns:31
+[ 2025-09-19 18:50:28,696 ] 32 root - INFO - Required number of columns:2
+[ 2025-09-19 18:50:28,696 ] 33 root - INFO - Data frame has columns:31
+[ 2025-09-19 18:50:29,031 ] 63 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[ 2025-09-19 18:50:29,033 ] 65 root - INFO - Starting data transformation
+[ 2025-09-19 18:50:29,090 ] 48 root - INFO - Entered get_data_trnasformer_object method of Trnasformation class
+[ 2025-09-19 18:50:29,090 ] 53 root - INFO - Initialise KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[ 2025-09-19 18:50:29,134 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2025-09-19 18:50:29,142 ] 50 root - INFO - Exited the save_object method of MainUtils class
+[ 2025-09-19 18:50:29,143 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2025-09-19 18:50:29,148 ] 50 root - INFO - Exited the save_object method of MainUtils class

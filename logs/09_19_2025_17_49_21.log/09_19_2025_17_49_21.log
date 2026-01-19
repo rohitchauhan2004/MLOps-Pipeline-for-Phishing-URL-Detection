@@ -1,0 +1,30 @@
+[ 2025-09-19 17:49:26,748 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-09-19 17:49:26,755 ] 107 dagshub - INFO - Accessing as prathmkapde17
+[ 2025-09-19 17:49:27,281 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/repos/prathmkapde17/MLOps-Pipeline-for-Phishing-URL-Detection "HTTP/1.1 200 OK"
+[ 2025-09-19 17:49:27,633 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-09-19 17:49:27,639 ] 107 dagshub - INFO - Initialized MLflow to track repo "prathmkapde17/MLOps-Pipeline-for-Phishing-URL-Detection"
+[ 2025-09-19 17:49:27,640 ] 107 dagshub - INFO - Repository prathmkapde17/MLOps-Pipeline-for-Phishing-URL-Detection initialized!
+[ 2025-09-19 17:49:27,640 ] 20 root - INFO - Initiate the data ingestion
+[ 2025-09-19 17:49:33,636 ] 65 root - INFO - Performed train test split on the dataframe
+[ 2025-09-19 17:49:33,636 ] 67 root - INFO - Exited split_data_as_train_test method of Data_Ingestion class
+[ 2025-09-19 17:49:33,636 ] 75 root - INFO - Exporting train and test file path.
+[ 2025-09-19 17:49:33,679 ] 84 root - INFO - Exported train and test file path.
+[ 2025-09-19 17:49:33,679 ] 22 root - INFO - Data Initiation Completed
+[ 2025-09-19 17:49:33,689 ] 26 root - INFO - Initiate the data Validation
+[ 2025-09-19 17:49:33,789 ] 32 root - INFO - Required number of columns:2
+[ 2025-09-19 17:49:33,789 ] 33 root - INFO - Data frame has columns:31
+[ 2025-09-19 17:49:33,789 ] 32 root - INFO - Required number of columns:2
+[ 2025-09-19 17:49:33,789 ] 33 root - INFO - Data frame has columns:31
+[ 2025-09-19 17:49:33,932 ] 28 root - INFO - data Validation Completed
+[ 2025-09-19 17:49:33,934 ] 31 root - INFO - data Transformation started
+[ 2025-09-19 17:49:33,934 ] 63 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[ 2025-09-19 17:49:33,934 ] 65 root - INFO - Starting data transformation
+[ 2025-09-19 17:49:33,962 ] 48 root - INFO - Entered get_data_trnasformer_object method of Trnasformation class
+[ 2025-09-19 17:49:33,962 ] 53 root - INFO - Initialise KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[ 2025-09-19 17:49:33,976 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2025-09-19 17:49:33,980 ] 50 root - INFO - Exited the save_object method of MainUtils class
+[ 2025-09-19 17:49:33,980 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2025-09-19 17:49:33,982 ] 50 root - INFO - Exited the save_object method of MainUtils class
+[ 2025-09-19 17:49:33,985 ] 35 root - INFO - data Transformation completed
+[ 2025-09-19 17:49:33,985 ] 37 root - INFO - Model Training sstared
+[ 2025-09-19 17:52:40,031 ] 147 root - ERROR - Error in training model: invalid index to scalar variable.
